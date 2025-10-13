@@ -10,6 +10,22 @@ img {
 .title {
   font-size: 36px;
   font-weight: 900;
+  text-align: center;
+  margin-bottom: 32px;
+}
+.fcontainer {
+  display: flex;
+  justify-content: center;
+  gap: 52px;
+
+}
+.incontainer {
+  text-align: center;
+  width: 200px;
+  flex-wrap: wrap;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 /* do not edit this footer */
@@ -24,3 +40,4 @@ img {
   justify-content: center;
   background: #eee;
 }
+/* As it seems, I got the same output but with longer code when i could've used a simpler approach like text-align: center; on the body */
